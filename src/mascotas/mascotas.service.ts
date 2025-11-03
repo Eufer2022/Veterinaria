@@ -1,4 +1,4 @@
 import { Injectable } from '@nestjs/common';
 
 @Injectable()
-export class ClientesMascotasService {}
+export class MascotasService {}

@@ -1,15 +1,15 @@
 import { Test, TestingModule } from '@nestjs/testing';
-import { HistorialMedicoController } from './historial_medico.controller';
+import { historial_medicoController } from './historial_medico.controller';
 
-describe('HistorialMedicoController', () => {
-  let controller: HistorialMedicoController;
+describe('historial_MedicoController', () => {
+  let controller: historial_medicoController;
 
   beforeEach(async () => {
     const module: TestingModule = await Test.createTestingModule({
-      controllers: [HistorialMedicoController],
+      controllers: [historial_medicoController],
     }).compile();
 
-    controller = module.get<HistorialMedicoController>(HistorialMedicoController);
+    controller = module.get<historial_medicoController>(historial_medicoController);
   });
 
   it('should be defined', () => {
