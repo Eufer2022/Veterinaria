@@ -1,7 +1,7 @@
 export class historial_medicomodel {
-    clienteId: string;
-    Diagnostico: string;
-    Vacuna: string;
-    Tratamiento: string;
-    Fecha: Date;
+    clientesId: string;
+    diagnostico: string;
+    vacuna: string;
+    tratamiento: string;
+    fecha: Date;
 }   

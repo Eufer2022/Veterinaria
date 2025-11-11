@@ -22,7 +22,7 @@ private nuevosclientes = [...nuevosclientes];
   }
 
   modificar(id: string, modificarDatos: any) {
-    const clientes = this.nuevosclientes.find(clientes => clientes.id === id);
+    const clientes = this.nuevosclientes.find(clientes => clientes.id == id);
     if (clientes) {
       Object.assign(clientes, modificarDatos);
     }
